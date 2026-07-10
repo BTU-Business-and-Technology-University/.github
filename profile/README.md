@@ -1,23 +1,37 @@
-## Business and Technology University (BTU)
+# Business and Technology University (BTU)
 
-BTU is a technology and entrepreneurship university in Tbilisi, Georgia, founded in 2016. Our teaching and research center on modern technologies, artificial intelligence, and entrepreneurship.
+*ბიზნესისა და ტექნოლოგიების უნივერსიტეტი*
 
-This is BTU's official GitHub organization. Here we publish open datasets and research resources, with a focus on Georgian-language AI and digital sovereignty.
+A technology and entrepreneurship university based in Tbilisi, Georgia. Founded in 2016.
 
-### Featured project
+### About
 
-**[Georgian Language AI Modeling Dataset](https://github.com/BTU-Business-and-Technology-University/georgian-language-ai-modeling-dataset)** is an open, multi-layer dataset for Georgian language AI modeling and benchmark development, published under CC BY-NC 4.0.
+BTU is one of Georgia's leading universities in technology, business, and artificial
+intelligence. We run bachelor's, master's, and doctoral programs shaped around real
+industry needs, supported by a research center, a career center, and a set of high-tech labs.
+More than 120 international development projects have been carried out here, reaching over
+1,000 people across the country every year.
 
-### About BTU
+### What we care about
 
-- Bachelor's, master's, and doctoral programs in business, technology, and AI
-- Research center, career center, and high-tech labs (AI, XR, Blockchain, Cybersecurity, and more)
-- Over 120 international development projects
+- Artificial intelligence in teaching, research, and daily operations
+- Cybersecurity, blockchain, and Industry 4.0
+- Renewable energy and sustainability
+- Entrepreneurship and startups
+- Gender equality and inclusive access to technology
 
-### Find us
+### Our labs
+
+Industry 4.0, iOS & Android, XR & AI, Renewable Energy, Blockchain, Cybersecurity,
+Sustainability, Microsoft, Martech, and the Media Lab and Podcast Studio.
+
+### On GitHub
+
+We share datasets, research code, and student projects with the community. Our first public
+dataset is [georgian-language-ai-modeling-dataset](https://github.com/BTU-Business-and-Technology-University/georgian-language-ai-modeling-dataset).
+
+### Reach us
 
 - Website: [btu.edu.ge](https://btu.edu.ge)
-- AI at BTU: [btuai.ge](https://btuai.ge)
-- Email: info@btu.edu.ge
-
-Tbilisi, Georgia
+- Email: github@btu.edu.ge
+- Address: I. Chavchavadze Avenue N82, Tbilisi 0179, Georgia
